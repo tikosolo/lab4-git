@@ -16,3 +16,7 @@ clone, commit, push, pull, ветвление, pull request и code review.
 ```
 gcc new_file.c -o weather
 ```
+
+## Погода
+
+Сегодня пасмурно, возможен дождь.
