@@ -10,3 +10,9 @@ clone, commit, push, pull, ветвление, pull request и code review.
 ## О проекте
 
 Небольшая программа на языке C, которая выводит прогноз погоды.
+
+## Сборка
+
+```
+gcc new_file.c -o weather
+```
